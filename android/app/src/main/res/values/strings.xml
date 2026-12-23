@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RocType</string>
+    <string name="ime_name">RocType — Multilingual Voice &amp; Smart Keyboard</string>
+    <string name="ime_subtype_en">Multilingual Voice &amp; Keyboard (RocType)</string>
+</resources>
